@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis Proyectos RAFA</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@300;400;600&display=swap');
+
+    body {
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 0;
+        background: radial-gradient(circle at top, #1c1f3b, #0f1124, #0a0b16);
+        color: #e5eaff;
+        text-align: center;
+        overflow-x: hidden;
+    }
+
+    /* Barra de navegación estilo Glass */
+    nav {
+        background: rgba(255, 255, 255, 0.06);
+        backdrop-filter: blur(8px);
+        padding: 18px;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    }
+
+    nav a {
+        color: #a8c6ff;
+        margin: 0 18px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: 0.3s ease;
+        font-size: 18px;
+    }
+
+    nav a:hover {
+        color: #ffffff;
+        text-shadow: 0 0 8px #5ea6ff;
+    }
+
+    /* Encabezados con efecto glow */
+    h1, h2, h3 {
+        color: #77aaff;
+        margin-top: 40px;
+        text-shadow: 0 0 12px rgba(90,150,255,0.4);
+        font-weight: 700;
+        letter-spacing: 1px;
+    }
+
+    /* Tarjetas modernas */
+    .card, 
+    .skill, 
+    .proyecto {
+        width: 85%;
+        max-width: 480px;
+        margin: 25px auto;
+        padding: 25px;
+        border-radius: 15px;
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(6px);
+        box-shadow: 0 8px 25px rgba(0,0,0,0.45);
+        transition: transform 0.25s ease, box-shadow 0.3s ease;
+        border: 1px solid rgba(255,255,255,0.06);
+    }
+
+    .card:hover,
+    .skill:hover,
+    .proyecto:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+    }
+
+    /* Imagenes */
+    .img-proyecto {
+        width: 100%;
+        border-radius: 12px;
+        margin-bottom: 12px;
+        box-shadow: 0 4px 18px rgba(0,0,0,0.5);
+        transition: 0.3s ease;
+    }
+
+    .img-proyecto:hover {
+        transform: scale(1.03);
+    }
+
+    /* Links */
+    a {
+        color: #89b7ff;
+        font-weight: bold;
+        transition: 0.3s ease;
+    }
+
+    a:hover {
+        color: #d3e4ff;
+    }
+
+    /* Animación suave en carga */
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    body, h1, h2, h3, .card, .skill {
+        animation: fadeIn 0.7s ease;
+    }
+</style>
+
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="proyectos.html">Proyectos</a>
+    <a href="habilidades.html">Habilidades</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+
+  <h2>Mis Proyectos</h2>
+
+  <div class="Proyecto 1">
+    <img src="proy.png" class="img-proyecto">
+    <h3>Proyecto 1</h3>
+    <p>Creamos un sistema de alumnos donde cada uno se puede registrar con nombre, correo y curso</p>
+  </div>
+
+  <div class="Musica">
+    <img src="musi.png" class="img-proyecto">
+    <h3>Musica</h3>
+    <p>Me encanta escuchar musica de todos los generos a cada rato, por horas, me gusta porque asi me inspiro hacer las cosas.</p>
+  </div>
+
+  <div class="Proyecto">
+    <img src="rep.png" class="img-proyecto">
+    <h3>Proyecto 3 Replica</h3>
+    <p>Creamos una replica de bootstrap de un html de nuestro interes. </p>
+  </div>
+
+</body>
+</html>
